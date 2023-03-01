@@ -1,0 +1,3 @@
+
+![QMS for manufacturing](https://www.qualityze.com/wp-content/uploads/2020/09/quality-management-software-for-manufacturing.jpg)
+The main focus of the quality is to develop the products where the customers will buy and also meet the safety and regulatory requirements. The manufacturers with an effective quality management can develop the better customer relationships, improving their market position and allows an organization to grow. Qualityze quality management software for manufacturing seamlessly integrates with the organization’s existing system for the enhanced functionality. Click this page to know more information on quality management software for manufacturing with Qualityze - https://www.qualityze.com/manufacturing-industry/ 
